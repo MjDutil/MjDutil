@@ -1,13 +1,17 @@
 
 <div align="center">
-  <img src="./assets/banner.svg" alt="Maria Júlia Dutil — Software Developer and Computer Engineering Student" width="100%" />
+  <img src="./assets/banner.svg" alt="Maria Júlia Dutil — Software Developer" width="100%" />
 
   <p>
-    <a href="https://www.linkedin.com/in/mariajuliadutil">LinkedIn</a>
-    &nbsp; / &nbsp;
-    <a href="https://majudutil.vercel.app/">Portfolio</a>
-    &nbsp; / &nbsp;
-    <a href="mailto:mariajuliadutil@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/mariajuliadutil">
+      <img src="https://img.shields.io/badge/LinkedIn-282139?style=for-the-badge&logo=linkedin&logoColor=C4B5FD" alt="LinkedIn" />
+    </a>
+    <a href="https://majudutil.vercel.app/">
+      <img src="https://img.shields.io/badge/Portfolio-282139?style=for-the-badge&logo=vercel&logoColor=C4B5FD" alt="Portfolio" />
+    </a>
+    <a href="mailto:mariajuliadutil@gmail.com">
+      <img src="https://img.shields.io/badge/Email-282139?style=for-the-badge&logo=gmail&logoColor=C4B5FD" alt="Email" />
+    </a>
   </p>
 </div>
 
