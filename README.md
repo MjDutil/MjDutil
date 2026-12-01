@@ -1,61 +1,108 @@
+
 <div align="center">
   <img src="./assets/banner.svg" alt="Maria Júlia Dutil — Software Developer and Computer Engineering Student" width="100%" />
-  <p><a href="https://www.linkedin.com/in/mariajuliadutil">LinkedIn</a> &nbsp;·&nbsp; <a href="https://majudutil.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="mailto:mariajuliadutil@gmail.com">Email</a></p>
+
+  <p>
+    <a href="https://www.linkedin.com/in/mariajuliadutil">LinkedIn</a>
+    &nbsp; / &nbsp;
+    <a href="https://majudutil.vercel.app/">Portfolio</a>
+    &nbsp; / &nbsp;
+    <a href="mailto:mariajuliadutil@gmail.com">Email</a>
+  </p>
 </div>
 
-## About me
+### About me
 
-I'm a Computer Engineering student and software developer with professional experience in web development, API integration and automation using Node.js.
+Computer Engineering student and software developer with professional experience in web development, API integration and automation using Node.js.
 
-I'm currently expanding my experience beyond web interfaces, focusing on Java, backend development and software engineering. I'm interested in how software is designed, tested and maintained, from business rules to architecture and infrastructure.
+Currently exploring Java, backend development and software architecture, with a growing interest in building reliable, maintainable systems.
 
-## Current focus
+---
 
-- **Java & Backend** — Spring ecosystem, REST APIs and data persistence.
-- **Software Engineering** — object-oriented design, architecture and maintainability.
-- **Software Quality** — automated testing and development practices.
-- **DevOps** — containers, infrastructure and CI/CD.
+### Current focus
 
-## Technical background
+**Java & Backend** — Spring Boot, REST APIs and persistence  
+**Software Engineering** — Object-oriented design and architecture  
+**Software Quality & DevOps** — Testing, containers and CI/CD
 
-**Professional experience**
+---
 
-<p><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,html,css,sass,git&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Node.js, HTML, CSS, Sass and Git" /></p>
+### Technical background
 
-Web development · API integration · Authentication · Automation scripts · Pull requests
+**Languages**
 
-**Academic & personal projects**
+<img src="https://skillicons.dev/icons?i=java,ts,js,python,cs,c,cpp&theme=dark" height="38" alt="Java, TypeScript, JavaScript, Python, C#, C and C++" />
 
-<p><img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,postgres,docker,maven,nginx&theme=dark" alt="Java, Spring, Python, FastAPI, PostgreSQL, Docker, Maven and Nginx" /></p>
+<sub>Professional: TypeScript, JavaScript · Academic: Java, Python, C, C++ · Learning: C#</sub>
 
-Object-oriented programming · Data structures · Modular and hexagonal architecture · C4 · ADRs · TDD, BDD and ATDD · Unit and integration testing
+**Backend & Databases**
 
-<p><img src="https://skillicons.dev/icons?i=tailwind,vite&theme=dark" alt="Tailwind CSS and Vite" /></p>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,fastapi,postgres,mysql&theme=dark" height="38" alt="Spring, Node.js, FastAPI, PostgreSQL and MySQL" />
 
-React Native · Expo · UI/UX · Responsive interfaces
+<sub>Professional: Node.js, API integration, authentication and automation.</sub>
 
-**Additional academic background**
+<sub>Academic projects and studies: Spring Boot, FastAPI, PostgreSQL, MySQL, SQL and JPA.</sub>
 
-C · C++ · SQL · Computer networks · Operating systems · Pattern recognition · Statistics
+**Software Engineering & Quality**
 
-Previously explored: Express, MySQL and Figma.
+- Object-oriented programming
+- Data structures
+- Modular and hexagonal architecture
+- C4 Model and ADRs
+- Software requirements
+- TDD, BDD and ATDD
+- Unit and integration testing
 
-Currently studying C# and deepening my Java and backend skills.
+<sub>Academic background and ongoing studies.</sub>
 
-## Selected projects
+**DevOps & Tools**
 
-| Project | Overview |
-| :-- | :-- |
-| [Evolia](https://github.com/MjDutil/DevOps-Project) | Academic team project exploring Java, Spring Boot, modular architecture, software testing and service integration. |
-| [Driver Universitário](https://github.com/MjDutil/DU-Driver-Universitario) | University ride-sharing mobile prototype built with React Native, Expo and TypeScript. |
-| [GeoShield](https://github.com/MjDutil/GeoShield) | Web project focused on climate and geospatial risk visualization. |
-| [Portfolio](https://github.com/MjDutil/Portfolio) | Personal website presenting my projects and professional journey. |
+<img src="https://skillicons.dev/icons?i=git,github,docker,maven,nginx&theme=dark" height="38" alt="Git, GitHub, Docker, Maven and Nginx" />
 
-## Contribution activity
+<sub>Professional: Git and pull requests · Academic projects: Docker, Maven and Nginx.</sub>
+
+**Web & Mobile**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,sass,tailwind,vite,figma&theme=dark" height="38" alt="React, Next.js, HTML, CSS, Sass, Tailwind CSS, Vite and Figma" />
+
+<sub>Professional: React, Next.js, HTML, CSS and Sass.</sub>
+
+<sub>Personal and academic projects: React Native, Expo, Tailwind CSS and Vite. Previously explored: Figma.</sub>
+
+---
+
+### Selected projects
+
+**01 / [Evolia](https://github.com/MjDutil/DevOps-Project)**
+
+Academic team project exploring modular architecture, software testing and service integration.
+
+<sub>Java · Spring Boot · Software Engineering</sub>
+
+**02 / [Driver Universitário](https://github.com/MjDutil/DU-Driver-Universitario)**
+
+Mobile prototype for university ride-sharing.
+
+<sub>TypeScript · React Native · Expo · UI/UX</sub>
+
+**03 / [GeoShield](https://github.com/MjDutil/GeoShield)**
+
+Web project focused on climate risk and geospatial visualization.
+
+<sub>React · TypeScript · Tailwind CSS</sub>
+
+**04 / [Portfolio](https://github.com/MjDutil/Portfolio)**
+
+Personal website presenting my projects and professional journey.
+
+<sub>React · TypeScript · Vite</sub>
+
+---
+
+### Contribution activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MjDutil/MjDutil/pacman-output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MjDutil/MjDutil/pacman-output/pacman-contribution-graph.svg">
   <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/MjDutil/MjDutil/pacman-output/pacman-contribution-graph.svg">
 </picture>
-
