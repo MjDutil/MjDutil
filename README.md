@@ -46,7 +46,7 @@ Currently studying C# and deepening my Java and backend skills.
 
 | Project | Overview |
 | :-- | :-- |
-| [DevOps Project](https://github.com/MjDutil/DevOps-Project) | Academic team project exploring Java, Spring Boot, modular architecture, software testing and service integration. |
+| [Evolia](https://github.com/MjDutil/DevOps-Project) | Academic team project exploring Java, Spring Boot, modular architecture, software testing and service integration. |
 | [Driver Universitário](https://github.com/MjDutil/DU-Driver-Universitario) | University ride-sharing mobile prototype built with React Native, Expo and TypeScript. |
 | [GeoShield](https://github.com/MjDutil/GeoShield) | Web project focused on climate and geospatial risk visualization. |
 | [Portfolio](https://github.com/MjDutil/Portfolio) | Personal website presenting my projects and professional journey. |
